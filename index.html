@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Syifa Reina - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div id="intro">
+    <div class="intro-box">
+      <h1 id="welcomeText">Welcome</h1>
+      <input type="text" id="nameInput" placeholder="Please enter your name">
+      <button id="startBtn">Start</button>
+    </div>
+  </div>
+
+  <nav>
+    <h2 class="logo">Syifa Reina</h2>
+    <div class="burger" id="burger">
+      <div class="line1"></div>
+      <div class="line2"></div>
+      <div class="line3"></div>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#profile">About</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1 id="typing"></h1>
+      <p>
+        Menciptakan Website Yang Inovatif, Fungsional,
+        <br>dan User-Friendly untuk Solusi Digital.
+      </p>
+
+      <div class="skills">
+        <span>React</span>
+        <span>Javascript</span>
+        <span>HTML</span>
+        <span>CSS</span>
+      </div>
+
+      <div class="cta-buttons">
+        <a href="#portfolio" class="cta-btn">Projects ↗</a>
+        <a href="#contact" class="cta-btn">Contact ✉</a>
+      </div>
+
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/syifa-reina-084ba2365" target="_blank" class="icon"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://github.com/reina24-dtp" target="_blank" class="icon"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.instagram.com/sifareinaa" target="_blank" class="icon"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-img">
+      <img class="floating" src="assets/gambar 1.jpeg" alt="Hero Image">
+    </div>
+  </section>
+
+  <section id="profile" class="profile-section">
+    <h2 class="profile-title">Our Profile</h2>
+
+    <div class="profile-block">
+      <h3>About Me</h3>
+      <div class="profile-row">
+        <div class="profile-photo">
+          <img src="assets/gambar 2.jpeg" alt="Profile Photo">
+        </div>
+        <div class="profile-desc">
+          <p>
+            Haloo, Perkenalkan Saya Syifa Reina Nurcandrani, siswa SMK Telkom Sidoarjo Jurusan Teknik Jaringan Akses Telekomunikasi. Saat ini di kelas 11 dengan minat dalam programming dan UI UX Design.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="profile-block">
+      <h3>About the School</h3>
+      <div class="school-row">
+        <div class="school-card">
+          <div class="school-img">
+            <img src="assets/gambar 3.jpg" alt="School Photo">
+          </div>
+          <p class="school-desc">
+            SMK Telkom Sidoarjo sekolah unggulan ICT dengan fasilitas modern dan tenaga pengajar kompeten.
+          </p>
+        </div>
+
+        <div class="vm-card">
+          <h4>Visi</h4>
+          <p>Mewujudkan Lulusan Tangguh, Berakhlak, dan Berwawasan Digital.</p>
+        </div>
+
+        <div class="vm-card">
+          <h4>Misi</h4>
+          <ol>
+            <li>Mengembangkan sistem pembinaan peserta didik untuk membentuk lulusan berkualitas</li>
+            <li>Menyelenggarakan pendidikan dengan kurikulum Link and Match</li>
+            <li>Mewujudkan lulusan siap untuk Bekerja, Melanjutkan, atau Wirausaha</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio" class="portfolio-section">
+    <h2 class="section-title">Portfolio Showcase</h2>
+    <p class="section-desc">Jelajahi proyek dan sertifikat yang merepresentasikan perjalanan belajarku.</p>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="projects">Portfolio</button>
+      <button class="tab-btn" data-tab="certificates">Sertifikat</button>
+    </div>
+
+    <div class="tab-content active" id="projects">
+      <div class="card-grid">
+        <div class="card">
+          <img src="assets/project 1.png" alt="Book App">
+          <h3>Book App</h3>
+          <p>Website untuk menampilkan koleksi buku.</p>
+        </div>
+        <div class="card">
+          <img src="assets/project 2.png" alt="Website Sekolah">
+          <h3>Website Sekolah SMK Telkom</h3>
+          <p>Website sekolah untuk perlombaan.</p>
+        </div>
+        <div class="card">
+          <img src="assets/project 3.png" alt="AsetSekolahApp">
+          <h3>AsetSekolahApp</h3>
+          <p>Aplikasi manajemen aset sekolah.</p>
+        </div>
+        <div class="card">
+          <img src="assets/project 4.png" alt="Euphonia 2025">
+          <h3>Euphonia 2025</h3>
+          <p>Website perayaan hari jadi sekolah.</p>
+        </div>
+        <div class="card">
+          <img src="assets/project 5.png" alt="Skincare Savvy">
+          <h3>Skincare Savvy</h3>
+          <p>Konsultasi kulit dan pembelian skincare.</p>
+        </div>
+        <div class="card">
+          <img src="assets/project 6.png" alt="Kompetisi Hub">
+          <h3>Kompetisi Hub</h3>
+          <p>Informasi event, lomba, dan workshop.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-content" id="certificates">
+      <div class="card-grid">
+        <div class="card">
+          <img src="assets/sertif 1.jpg" alt="Soft Skills">
+          <h3>Soft Skills</h3>
+        </div>
+        <div class="card">
+          <img src="assets/sertif 2.png" alt="ExplorAItion">
+          <h3>ExplorAItion</h3>
+        </div>
+        <div class="card">
+          <img src="assets/sertif 3.jpg" alt="Digiup">
+          <h3>Digiup</h3>
+        </div>
+        <div class="card">
+          <img src="assets/sertif 4.jpg" alt="Semi Finalist">
+          <h3>Semi Finalist Infra</h3>
+        </div>
+        <div class="card">
+          <img src="assets/sertif 5.jpg" alt="Designova">
+          <h3>Designova</h3>
+        </div>
+        <div class="card">
+          <img src="assets/sertif 6.jpg" alt="AI Fundamentals">
+          <h3>AI Fundamentals</h3>
+        </div>
+        <div class="card">
+          <img src="assets/sertif 7.jpg" alt="Manajemen Proyek">
+          <h3>Dasar Manajemen Proyek</h3>
+        </div>
+        <div class="card">
+          <img src="assets/sertif 8.jpg" alt="Financial Literacy">
+          <h3>Financial Literacy</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <h2 class="section-title">Message Us</h2>
+    <div class="container">
+      <form id="form" class="glass">
+        <input type="email" id="email" placeholder="Email">
+        <input type="text" id="name" placeholder="Name">
+        <input type="tel" id="phone" placeholder="Phone Number">
+        <textarea id="message" placeholder="Message"></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+
+      <div class="result glass" id="result">
+        <p><b>Waktu:</b> -</p>
+        <p><b>Nama:</b> -</p>
+        <p><b>Email:</b> -</p>
+        <p><b>Phone:</b> -</p>
+        <p><b>Pesan:</b> -</p>
+      </div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast">Message sent successfully 🎉</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
